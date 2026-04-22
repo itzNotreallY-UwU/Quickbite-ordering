@@ -1,0 +1,627 @@
+/* style.css — Black theme, white text, matching gallery purple */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  min-height: 100vh;
+}
+
+/* ========== NAVIGATION - Matching gallery ========== */
+.navbar {
+  background-color: #ffffff !important;
+  border-bottom: 2px solid purple;
+}
+
+.navbar-brand {
+  color: purple !important;
+  font-weight: bold;
+}
+
+.navbar-brand:hover {
+  color: #5a00a3 !important;
+}
+
+.nav-link {
+  color: #000000 !important;
+}
+
+.nav-link:hover {
+  color: purple !important;
+}
+
+.nav-link.active {
+  color: purple !important;
+  font-weight: bold;
+}
+
+.navbar-toggler {
+  border-color: purple !important;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='purple' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+/* ========== FORM ELEMENTS ========== */
+.form-control,
+.form-select,
+textarea.form-control {
+  background-color: #111111 !important;
+  color: #ffffff !important;
+  border: 1px solid #333333 !important;
+}
+
+.form-control:focus,
+.form-select:focus,
+textarea.form-control:focus {
+  background-color: #1a1a1a !important;
+  color: white !important;
+  border-color: purple !important;
+  box-shadow: 0 0 0 0.2rem rgba(128, 0, 128, 0.25) !important;
+}
+
+.form-control::placeholder,
+textarea.form-control::placeholder {
+  color: #888888 !important;
+  opacity: 0.7;
+}
+
+.form-label {
+  color: #ffffff !important;
+}
+
+/* ========== CARD - Matching gallery ========== */
+.card {
+  background-color: #111111 !important;
+  color: white !important;
+  border: 1px solid purple !important;
+}
+
+.order-card {
+  background-color: #111111 !important;
+  border: 1px solid purple !important;
+  border-radius: 10px;
+}
+
+/* ========== BUTTONS - Purple theme matching gallery ========== */
+.btn-purple {
+  background-color: purple !important;
+  color: white !important;
+  border: none !important;
+  font-weight: 500;
+}
+
+.btn-purple:hover {
+  background-color: #5a00a3 !important;
+  color: white !important;
+}
+
+.btn-outline-purple {
+  background-color: transparent !important;
+  border: 1px solid purple !important;
+  color: white !important;
+}
+
+.btn-outline-purple:hover {
+  background-color: Pink !important;
+  border-color: purple !important;
+  color: white !important;
+}
+
+.btn-check:checked + .btn-outline-purple {
+  background-color: purple !important;
+  color: white !important;
+}
+
+/* Outline light button */
+.btn-outline-light {
+  border-color: purple !important;
+  color: white !important;
+}
+
+.btn-outline-light:hover {
+  background-color: purple !important;
+  border-color: purple !important;
+  color: white !important;
+}
+
+/* ========== MODAL STYLES ========== */
+.modal-content {
+  background-color: #111111 !important;
+  color: white !important;
+  border: 1px solid purple !important;
+}
+
+.modal-header {
+  border-bottom: 1px solid #333333 !important;
+}
+
+.modal-footer {
+  border-top: 1px solid #333333 !important;
+}
+
+.modal-title {
+  color: #ffffff !important;
+}
+
+.modal-body {
+  color: #f0f0f0 !important;
+}
+
+.btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%) !important;
+}
+
+/* ========== PHONE BAR ========== */
+.phone-bar .btn {
+  background-color: #111111 !important;
+  border: 1px solid purple !important;
+  color: white !important;
+}
+
+.phone-bar .btn:hover {
+  background-color: purple !important;
+  color: white !important;
+}
+
+/* ========== LAYOUT ========== */
+.container-custom {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+h2, h3, h4, h5, h6, p, label {
+  color: #ffffff !important;
+}
+
+.text-white-50 {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.text-success {
+  color: #4ade80 !important;
+}
+
+/* ========== VALIDATION STYLES ========== */
+.invalid-feedback {
+  color: #ff8080 !important;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.is-invalid {
+  border-color: #dc3545 !important;
+}
+
+.is-valid {
+  border-color: purple !important;
+}
+
+.was-validated .form-control:valid,
+.was-validated .form-select:valid,
+.form-control.is-valid,
+.form-select.is-valid,
+textarea.form-control.is-valid {
+  border-color: purple !important;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='purple' d='M2.3 6.73L.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1z'/%3e%3c/svg%3e") !important;
+}
+
+.was-validated .form-control:invalid,
+.was-validated .form-select:invalid,
+.form-control.is-invalid,
+.form-select.is-invalid,
+textarea.form-control.is-invalid {
+  border-color: #dc3545 !important;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' width='12' height='12' fill='none' stroke='%23dc3545'%3e%3ccircle cx='6' cy='6' r='4.5'/%3e%3cpath stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/%3e%3ccircle cx='6' cy='8.2' r='.6' fill='%23dc3545' stroke='none'/%3e%3c/svg%3e") !important;
+}
+
+/* ========== SUCCESS MODAL ANIMATION ========== */
+@keyframes slideIn {
+  0% {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes checkmarkPop {
+  0% {
+    transform: scale(0);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+#successModal .modal-body {
+  animation: slideIn 0.4s ease-out;
+}
+
+.checkmark-icon {
+  font-size: 4rem;
+  color: purple;
+  margin-bottom: 1rem;
+  animation: checkmarkPop 0.5s ease-out;
+}
+
+/* ========== MISC ========== */
+.badge {
+  color: white !important;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+/* Order details in modal */
+.order-detail-item {
+  padding: 8px 0;
+  border-bottom: 1px solid #333333;
+}
+
+.order-detail-item:last-child {
+  border-bottom: none;
+}
+
+.order-total {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: purple;
+}
+
+body {
+            background-color: #000; /* black */
+            color: #fff;
+        }
+
+        .navbar {
+            background-color: #fff !important;
+        }
+
+        .navbar-brand {
+            color: purple !important;
+            font-weight: bold;
+        }
+
+        .nav-link {
+            color: #000 !important;
+        }
+
+        .btn-purple {
+            background-color: purple;
+            color: white;
+            border: none;
+        }
+
+        .btn-purple:hover {
+            background-color: #5a00a3;
+        }
+
+        .card {
+            background-color: #111;
+            color: white;
+            border: 1px solid purple;
+        }
+
+        .carousel-caption {
+            background: rgba(0,0,0,0.6);
+            border-radius: 10px;
+        }
+		.card-img-top {
+    height: 200px;        /* same height for all */
+    object-fit: cover;    /* crop nicely, not stretch */
+}
+        
+       .card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-body .btn {
+    margin-top: auto;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000;   
+    color: #FFFFFF;
+    font-family: system-ui, sans-serif;
+    min-height: 100vh;
+    padding-bottom: 20px;
+}
+
+
+.btn-purple {
+    background-color: #6a0dad;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 40px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+    box-shadow: 0 2px 5px rgba(106, 13, 173, 0.3);
+}
+
+.btn-purple:hover {
+    background-color: #8a2be2;
+    color: white;
+    transform: scale(1.02);
+    box-shadow: 0 6px 12px rgba(106, 13, 173, 0.4);
+}
+
+.btn-primary {
+    background-color: #6a0dad;
+    border-color: #6a0dad;
+}
+.btn-primary:hover {
+    background-color: #8a2be2;
+    border-color: #8a2be2;
+}
+
+.card {
+    background-color: #111111;
+    border: 1px solid #6a0dad;
+    border-radius: 20px;
+    transition: transform 0.25s ease, box-shadow 0.3s;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(106, 13, 173, 0.25);
+    border-color: #9b4dff;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid rgba(106, 13, 173, 0.4);
+    transition: transform 0.4s;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.02);
+}
+
+.card-body {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1.25rem;
+}
+
+.card-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+    color: #fff;
+}
+
+.price-tag {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #c084fc;
+    margin: 0.5rem 0;
+}
+
+.card-text {
+    color: #cccccc;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.card-body .btn {
+    margin-top: 0.75rem;
+    align-self: center;
+    width: 80%;
+}
+
+.carousel-item img {
+    height: 480px;
+    object-fit: cover;
+    filter: brightness(0.75);
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(3px);
+    border-radius: 30px;
+    padding: 1rem 2rem;
+    bottom: 25%;
+    border-left: 4px solid #6a0dad;
+    text-align: center;
+}
+
+.carousel-caption h5 {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #ffffff;
+    text-shadow: 2px 2px 5px black;
+}
+
+.carousel-caption p {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #e9d5ff;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #6a0dad;
+    border-radius: 50%;
+    padding: 1.2rem;
+    background-size: 50%;
+}
+
+.section-header {
+    position: relative;
+    display: inline-block;
+    font-weight: 800;
+    background: linear-gradient(135deg, #ffffff, #c084fc);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-bottom: 0.5rem;
+}
+
+.purple-underline {
+    width: 80px;
+    height: 4px;
+    background: #6a0dad;
+    margin: 10px auto 0;
+    border-radius: 4px;
+}
+
+.badge-purple {
+    background-color: #6a0dad;
+    color: white;
+    font-size: 0.7rem;
+    border-radius: 30px;
+    padding: 0.3rem 0.8rem;
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 2;
+    font-weight: 600;
+}
+
+.card {
+    position: relative;
+}
+
+.footer-note {
+    border-top: 1px solid #222;
+    background-color: #030303;
+    color: #aaa;
+}
+
+.webkit-scrollbar {
+    width: 8px;
+}
+.webkit-scrollbar-track {
+    background: #1a1a1a;
+}
+.webkit-scrollbar-thumb {
+    background: #6a0dad;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 280px;
+    }
+    .carousel-caption h5 {
+        font-size: 1.2rem;
+    }
+    .carousel-caption p {
+        font-size: 0.8rem;
+    }
+    .card-img-top {
+        height: 170px;
+    }
+    .btn-purple {
+        padding: 6px 16px;
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 380px) {
+    .d-flex.gap-2 {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.btn:focus,
+a:focus {
+    outline: 2px solid #6a0dad;
+    outline-offset: 2px;
+}
+
+.btn:active {
+    transform: scale(0.97) !important;
+}
+
+.home-container {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 16px !important;
+}
+
+.list-group-item {
+    border-left: none;
+    border-right: none;
+    padding: 14px 16px;
+    font-size: 1rem;
+    background-color: transparent;
+    color: #eee;
+    border-color: #333;
+}
+.list-group-item:first-child {
+    border-top: none;
+}
+.list-group-item:last-child {
+    border-bottom: none;
+}
+
+body {
+            background-color: black;
+            color: white;
+        }
+        .login-box {
+            background-color: #1a1a1a;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 10px rgba(255,255,255,0.1);
+        }
+        .btn-purple {
+            background-color: purple;
+            color: white;
+        }
+        .btn-purple:hover {
+            background-color: #6a0dad;
+        }

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>QuickBite - Home</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="home.html">QuickBite</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarOrder" 
+            aria-controls="navbarOrder" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarOrder">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="order.html">Order</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html">Log Out</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <div class="container home-container py-4">
+    
+    <div class="text-center mb-4">
+      <h1 class="display-6 fw-bold text-primary">🍔 QuickBite</h1>
+      <p style="color:white;" >Delicious meals, fast & fresh!</p>
+    </div>
+
+    <div class="card shadow-sm mb-4 border-0 rounded-4">
+      <div class="card-body text-center">
+        <h5 class="card-title">Welcome back, Foodie! 👋</h5>
+        <p class="card-text">Hungry? Explore our gallery and place your order now.</p>
+        <span class="badge bg-warning text-dark">⭐ Fast Delivery ⭐</span>
+      </div>
+    </div>
+
+    <div class="row g-3 mb-5">
+      <div class="col-6">
+        <a href="gallery.html" class="btn btn-primary w-100 py-3 rounded-3 shadow-sm nav-btn">
+          🖼️ Gallery
+        </a>
+      </div>
+      <div class="col-6">
+        <a href="order.html" class="btn btn-success w-100 py-3 rounded-3 shadow-sm nav-btn">
+          📝 Order Now
+        </a>
+      </div>
+    </div>
+
+    <div class="card shadow-sm border-0 rounded-4">
+      <div class="card-header bg-black fw-bold fs-5 border-0 pt-3">
+        🔥 Today's Specials
+      </div>
+      <ul class="list-group list-group-flush rounded-4">
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          🍕 Pepperoni Pizza
+          <span class="badge bg-danger rounded-pill">-20%</span>
+        </li>
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          🍔 Double Cheeseburger
+          <span class="badge bg-danger rounded-pill">-15%</span>
+        </li>
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          🍝 Pasta
+          <span class="badge bg-danger rounded-pill">-10%</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="card shadow-sm mt-4 border-0 rounded-4">
+      <div class="card-body">
+        <h6 class="card-subtitle mb-3 text-secondary">📞 Need help? Contact us directly</h6>
+        <div class="d-flex justify-content-around flex-wrap gap-2">
+          <a href="tel:+60123456789" class="btn btn-outline-primary rounded-pill px-4">
+            📞 Call
+          </a>
+          <a href="mailto:support@quickbite.com" class="btn btn-outline-danger rounded-pill px-4">
+            ✉️ Email
+          </a>
+          <a href="sms:+60123456789" class="btn btn-outline-success rounded-pill px-4">
+            💬 SMS
+          </a>
+          <a href="https://wa.me/60123456789" class="btn btn-outline-secondary rounded-pill px-4">
+            📱 WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

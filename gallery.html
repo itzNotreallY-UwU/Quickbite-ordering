@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>QuickBite - Gallery</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+
+    
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container">
+        <a class="navbar-brand" href="home.html">QuickBite</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="order.html">Order</a></li>
+				<li class="nav-item"><a class="nav-link" href="index.html">Log Out</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CAROUSEL -->
+<div class="container mt-4">
+    <h2 class="text-center mb-3">Featured Food</h2>
+
+    <div id="foodCarousel" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img src="burger.jpg" class="d-block w-100">
+                <div class="carousel-caption">
+                    <h5>Burger</h5>
+                    <p>Juicy and delicious</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="pizza.jpg" class="d-block w-100">
+                <div class="carousel-caption">
+                    <h5>Pizza</h5>
+                    <p>Cheesy and hot</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="pasta.jpg" class="d-block w-100">
+                <div class="carousel-caption">
+                    <h5>Pasta</h5>
+                    <p>Creamy and tasty</p>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" data-bs-target="#foodCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" data-bs-target="#foodCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+</div>
+
+<!-- GRID MENU -->
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Menu</h2>
+
+    <div class="row g-3">
+
+        <div class="col-6 col-md-4">
+            <div class="card">
+                <img src="burger.jpg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Burger</h5>
+                    <p>RM13</p>
+                    <a href="order.html" class="btn btn-purple">Order</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-4">
+            <div class="card">
+                <img src="pizza.jpg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Pizza</h5>
+                    <p>RM25</p>
+                    <a href="order.html" class="btn btn-purple">Order</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-4">
+            <div class="card">
+                <img src="pasta.jpg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Pasta</h5>
+                    <p>RM18</p>
+                    <a href="order.html" class="btn btn-purple">Order</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="text-center mt-4">
+        <a href="home.html" class="btn btn-purple">Back to Home</a>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
